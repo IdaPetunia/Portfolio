@@ -3,143 +3,277 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ida Ovreberg | Media Design Portfolio</title>
+    <meta
+      name="description"
+      content="The portfolio of Ida Øvreberg, a Media and Interaction Design student exploring thoughtful digital experiences."
+    />
+    <title>Ida Øvreberg — Media &amp; Interaction Design</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="projects">
-    <header class="hero">
-      <div class="hero__content">
-        <div class="hero__grid">
-          <div class="hero__copy">
-            <p class="eyebrow">Hi, I'm Ida Øvreberg</p>
-            <h1>Designing digital experiences<br />with creativity &amp; technology.</h1>
-            <p class="hero__meta">UI/UX · WEB DEVELOPMENT · DIGITAL SYSTEMS · AI</p>
-            <p class="hero__text">
-              Media and Interaction Design student interested in digital products, web development, digital systems and user-friendly experiences.
-            </p>
-            <a class="hero__button" href="projects.html">See my projects</a>
-          </div>
-        </div>
-      </div>       
+  <body class="home">
+    <header class="home-header">
+      <a class="home-header__mark" href="#top" aria-label="Ida Øvreberg, home">IØ.</a>
+      <nav class="home-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#early-work">Early Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </header>
 
-    <main>
-      <section id="about" class="section about">
-        <div class="section__wrapper">
-          <div class="about__layout">
-            <div class="about__content">
-              <div class="section__heading">
-                <span>About me</span>
-                <h2>What Drives My Work.</h2>
-              </div>
-              <p>
-                I'm a Media and Interaction Design student interested in the intersection of design and technology. I enjoy exploring how digital products, web experiences and systems can be made more intuitive, useful and engaging.
-              </p>
-            </div>
-
-            <aside class="about__photo-wrap">
-              <div>
-                <div class="about__photo">
-                  <img src="images/about-me.jpg" alt="Portrait of Ida Leivdal Øvreberg" />
-                </div>
-                <div class="about__photo-label">Portrait</div>
-              </div>
-            </aside>
-          </div>
-
-          <div class="about__cards">
-            <article class="card">
-              <h3>Design & Interaction</h3>
-              <p>I enjoy creating intuitive interfaces and exploring how people interact with digital products.</p>
-            </article>
-            <article class="card">
-              <h3>Web & Technology</h3>
-              <p>I'm interested in web development, programming, databases, and how digital systems work behind the interface.</p>
-            </article>
-            <article class="card">
-              <h3>AI & Exploration</h3>
-              <p>I enjoy experimenting with AI tools and new technologies to explore ideas and develop creative digital solutions.</p>
-            </article>
-          </div>
+    <main id="top">
+      <section class="home-intro" aria-labelledby="home-title">
+        <div class="home-intro__heading">
+          <p class="home-eyebrow">Media &amp; Interaction Design</p>
+          <h1 id="home-title">
+            <span>Ida</span>
+            <span>Øvreberg</span>
+          </h1>
+          <p class="home-intro__location">Bergen, Norway</p>
         </div>
-      </section>
-
-      <section id="projects" class="section projects">
-        <div class="section__wrapper">
-          <div class="section__heading">
-            <span>My projects</span>
-            <h2>Selected work</h2>
-          </div>
-
-          <div class="project-grid">
-            <article class="project-card project-card--space-between">
-              <a class="project-card__link" href="space-between.html">
-                <div class="project-card__image">
-                  <img src="images/project-the-space-between.jpg" alt="The Space between" />
-                </div>
-                <div class="project-card__info">
-                  <span class="project-card__category">Game Design</span>
-                  <h3>The Space between</h3>
-                  <p>An interactive game about emotional overwhelm, pacing, and learning to slow down..</p>
-                  <div class="project-card__cta">View project →</div>
-                </div>
-              </a>
-            </article>
-
-            <article class="project-card project-card--nexai">
-              <a class="project-card__link" href="nexai.html">
-                <div class="project-card__image">
-                  <img src="images/hero-nexai.jpg" alt="Nexai" />
-                </div>
-                <div class="project-card__info">
-                  <span class="project-card__category">Vibe-Coding</span>
-                  <h3>Nexai</h3>
-                  <p>An AI-powered project developed during first semester of the master's program.</p>
-                  <div class="project-card__cta">View project →</div>
-                </div>
-              </a>
-            </article>
-
-          </div>
-          <div class="projects__controls">
-            <a class="view-all-projects" href="projects.html">View all projects →</a>
-          </div>
-        </div>
-      </section>
-      
-
-      <section id="about" class="my_background">
-        <div class="section__wrapper">
-          <div class="section__heading">
-            <span>Background</span>
-            <h2>A background in technology and design</h2>
-          </div>
+        <div class="home-intro__note">
+          <span class="home-intro__rule" aria-hidden="true"></span>
           <p>
-            With a Bachelor's degree in Information Science and a current Master's in Media and Interaction Design, I've developed an interest in the space between technology and design. My education has given me experience with web development, digital systems and interaction design, while allowing me to explore how technology can be used creatively.
+            I’m interested in the space between design and technology, and in
+            creating thoughtful digital experiences.
+          </p>
+          <div class="home-intro__socials" aria-label="Find me online">
+            <a href="https://github.com/IdaPetunia" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.41.11-2.94 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.66.11 2.94.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+              </svg>
+              <span>GitHub</span>
+              <span class="home-intro__social-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/idaovreberg" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.91H4.96V9.35h2.97v9.56ZM6.45 8.04a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.46 10.87h-2.97v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.63V9.35h2.85v1.3h.04c.4-.75 1.37-1.55 2.82-1.55 3.01 0 3.57 1.98 3.57 4.56v5.25Z"/>
+              </svg>
+              <span>LinkedIn</span>
+              <span class="home-intro__social-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <a href="#projects">A little of what I make <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="image-story" aria-label="A selection of my work and process">
+        <p class="image-story__masthead">Selected images <span>01—04</span></p>
+        <a class="image-story__item image-story__item--hush" href="space-between.html">
+          <img
+            src="images/project-the-space-between.jpg"
+            alt="Illustrated cover artwork for The Space Between: Hush, featuring a small teddy bear on a winding path"
+            width="1408"
+            height="704"
+            fetchpriority="high"
+          />
+          <span class="image-story__caption">
+            <span>The Space Between: Hush</span>
+            <span>Game design <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+        <a class="image-story__item image-story__item--nexai" href="nexai.html">
+          <img
+            src="images/feature1.jpg"
+            alt="Nexai photography assistant interface offering a composition suggestion on a phone screen"
+            width="445"
+            height="1365"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="image-story__caption">
+            <span>Nexai</span>
+            <span>AI &amp; interaction <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+        <a class="image-story__item image-story__item--portrait" href="#about">
+          <img
+            src="images/about-me.jpg"
+            alt="Portrait of Ida Leivdal Øvreberg"
+            width="156"
+            height="208"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="image-story__caption">
+            <span>A little about me</span>
+            <span>Meet Ida <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+        <a class="image-story__item image-story__item--game" href="nexai.html">
+          <img
+            src="images/brainstorm.jpg"
+            alt="A hand-drawn brainstorming map of early ideas for the Nexai project"
+            width="1338"
+            height="650"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="image-story__caption">
+            <span>Ideas, before the interface</span>
+            <span>Nexai process <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+      </section>
+
+      <section class="home-projects" id="projects" aria-labelledby="projects-title">
+        <div class="home-section-heading">
+          <div>
+            <p class="home-eyebrow">Selected work</p>
+            <h2 id="projects-title">My favorites</h2>
+          </div>
+          <span class="home-section-heading__aside">01 — 02</span>
+        </div>
+
+        <div class="case-list">
+          <article class="case-item">
+            <a class="case-item__image" href="space-between.html" aria-label="Explore The Space Between: Hush">
+              <img
+                src="images/project-the-space-between.jpg"
+                alt="Illustrated world of The Space Between: Hush"
+                width="1408"
+                height="704"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="case-item__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="case-item__details">
+              <span class="case-item__number">01 / Game design</span>
+              <h3><a href="space-between.html">The Space Between: Hush</a></h3>
+              <p>An interactive game about emotional overwhelm, pacing, and learning to slow down.</p>
+              <a class="case-item__link" href="space-between.html">Read the case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="case-item case-item--reverse">
+            <a class="case-item__image" href="nexai.html" aria-label="Explore the Nexai case study">
+              <img
+                src="images/hero-nexai.jpg"
+                alt="Nexai AI-assisted photography app concept displayed on a phone"
+                width="1628"
+                height="970"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="case-item__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="case-item__details">
+              <span class="case-item__number">02 / AI &amp; interaction design</span>
+              <h3><a href="nexai.html">Nexai</a></h3>
+              <p>An AI-assisted photography tool exploring how real-time feedback can support a photographer’s creative process.</p>
+              <a class="case-item__link" href="nexai.html">Read the case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="early-work" id="early-work" aria-labelledby="early-work-title">
+        <div class="early-work__intro">
+          <p class="home-eyebrow">From the archive / 2019</p>
+          <h2 id="early-work-title">Early Work —<br />Media &amp; Communication</h2>
+          <p>
+            A selection of earlier creative projects from my Media and
+            Communication studies in upper secondary school, exploring
+            photography, visual storytelling, and editorial design.
           </p>
         </div>
-
-
+        <div class="early-work__projects">
+          <figure class="early-work__project early-work__project--fashion">
+            <img
+              src="images/fashion-editorial.jpg"
+              alt="Fashion editorial photograph of a model in a grey coat, with the title Fashion"
+              width="1115"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="early-work__number">01 / Editorial series</span>
+              <span class="early-work__title">Fashion</span>
+              <span class="early-work__description">Fashion photography &amp; visual storytelling</span>
+            </figcaption>
+          </figure>
+          <figure class="early-work__project early-work__project--news">
+            <img
+              src="images/fall-news-cover.jpg"
+              alt="Fall News editorial cover featuring a portrait against a vivid yellow background"
+              width="1066"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="early-work__number">02 / Editorial design</span>
+              <span class="early-work__title">Fall News</span>
+              <span class="early-work__description">Photography &amp; visual communication</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
-    </main>
-      <section id="contact-cta" class="section contact-cta">
-        <div class="section__wrapper">
-          <div class="cta__panel">
-            <h2>LET'S CREATE SOMETHING TOGETHER.</h2>
-            <p>I'm always open to new ideas, collaborations, and opportunities to create meaningful digital experiences.</p>
-            <a class="cta__button" href="mailto:ida.ovreberg@gmail.com">Get in touch →</a>
-            <div class="cta__links">
-              <a href="mailto:ida.ovreberg@gmail.com">ida.ovreberg@gmail.com</a>
-              <a href="https://www.linkedin.com/in/idaovreberg" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://github.com/IdaPetunia" target="_blank" rel="noopener">GitHub</a>
-            </div>
+
+      <section class="home-about" id="about" aria-labelledby="about-title">
+        <div class="home-about__copy">
+          <p class="home-eyebrow">About me / Ida Øvreberg</p>
+          <h2 id="about-title">
+            <span>Somewhere</span>
+            <span>between <em>design</em></span>
+            <span>and technology.</span>
+          </h2>
+          <p>
+            I’m studying Media and Interaction Design at the University of
+            Bergen, with a background in Information Science. I’m interested in
+            the space between design and technology, and in creating thoughtful
+            digital experiences.
+          </p>
+          <div class="home-about__interests" aria-label="Areas of interest">
+            <span>Design &amp; interaction</span>
+            <span>Web &amp; technology</span>
+            <span>AI &amp; exploration</span>
           </div>
         </div>
-
+        <div class="about-diary" aria-label="Personal photo diary">
+          <p class="about-diary__label"><span>Notes from here &amp; there</span><span>01—02</span></p>
+          <figure class="about-diary__photo about-diary__photo--granada">
+            <img
+              src="images/intro-granada.jpg"
+              alt="Ida travelling in Granada, standing in a historic courtyard"
+              width="1102"
+              height="1242"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figure class="about-diary__photo about-diary__photo--portrait">
+            <img
+              src="images/intro-portrait.jpg"
+              alt="Portrait of Ida Øvreberg"
+              width="914"
+              height="1146"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
       </section>
 
-    <footer class="footer">
-      <p>@Ida Leivdal Øvreberg • Media and Interaction Design</p>
+      <section class="home-contact" id="contact" aria-labelledby="contact-title">
+        <p class="home-eyebrow">Have something in mind?</p>
+        <h2 id="contact-title">Let’s start a conversation.</h2>
+        <a class="home-contact__email" href="mailto:ida.ovreberg@gmail.com">
+          ida.ovreberg@gmail.com <span aria-hidden="true">↗</span>
+        </a>
+        <div class="home-contact__links">
+          <a href="https://www.linkedin.com/in/idaovreberg" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/IdaPetunia" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="home-footer">
+      <a href="#top">Ida Øvreberg</a>
+      <span>Media &amp; Interaction Design</span>
+      <a href="#top" aria-label="Back to top">Back to top ↑</a>
     </footer>
   </body>
 </html>
