@@ -65,7 +65,7 @@ body.space-between .__heading span {
 }
 
 body.space-between .placeholder {
-  background: linear-gradient(180deg, rgba(79, 110, 143, 0.08), rgba(255, 255, 255, 0.92));
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(255, 255, 255, 0.92));
   border-color: rgba(79, 110, 143, 0.12);
 }
 
@@ -3274,5 +3274,431 @@ body.home .home-about {
 
   .early-lightbox__image {
     max-height: 70dvh;
+  }
+}
+
+/* Experience & Creative Work */
+.experience-teaser {
+  width: min(calc(100% - 3rem), 1180px);
+  margin: 8.5rem auto;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.55fr) minmax(0, 1.45fr);
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.experience-teaser__heading h2 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+}
+
+.experience-teaser__heading h2 em {
+  color: #ff0000;
+  font-weight: 400;
+}
+
+.experience-teaser__card {
+  min-height: 410px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  background: #ff0000;
+  color: #fffcef;
+  overflow: hidden;
+}
+
+.experience-teaser__brand {
+  display: grid;
+  place-items: center;
+  border-right: 1px solid rgba(255, 252, 239, 0.38);
+  overflow: hidden;
+}
+
+.experience-teaser__brand img {
+  width: 100%;
+  height: 100%;
+  min-height: 410px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.experience-teaser__card:hover .experience-teaser__brand img {
+  transform: none;
+}
+
+.experience-teaser__copy {
+  padding: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.experience-teaser__meta {
+  margin: 0 0 auto;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.experience-teaser__copy h3 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  line-height: 1;
+  font-weight: 400;
+}
+
+.experience-teaser__copy > p:not(.experience-teaser__meta) {
+  margin: 1.15rem 0 1.5rem;
+  max-width: 31ch;
+  line-height: 1.55;
+}
+
+.experience-teaser__link {
+  font-weight: 700;
+  border-top: 1px solid rgba(255, 252, 239, 0.38);
+  padding-top: 1rem;
+}
+
+/* Ochaya experience page */
+.ochaya-main {
+  width: min(calc(100% - 3rem), 1180px);
+  margin: 0 auto;
+  padding-bottom: 8rem;
+}
+
+.ochaya-hero {
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: stretch;
+  border-top: 1px solid #ff0000;
+  border-bottom: 1px solid #ff0000;
+}
+
+.ochaya-hero__copy {
+  padding: 4.5rem 2.5rem 3.5rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.ochaya-hero h1 {
+  margin: 0;
+  color: #ff0000;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(5.5rem, 11vw, 10rem);
+  line-height: 0.82;
+  letter-spacing: -0.07em;
+  font-weight: 400;
+}
+
+.ochaya-hero__role {
+  margin: 1.5rem 0 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ochaya-hero__brand {
+  background: #ff0000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.ochaya-hero__brand img {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.ochaya-overview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  padding: 7rem 0;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.ochaya-index {
+  color: #ff0000;
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+}
+
+.ochaya-overview h2,
+.ochaya-work h2 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+}
+
+.ochaya-overview h2 em {
+  color: #ff0000;
+  font-weight: 400;
+}
+
+.ochaya-overview__copy {
+  align-self: end;
+  max-width: 44rem;
+}
+
+.ochaya-overview__copy > p {
+  margin: 0 0 2rem;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.55;
+}
+
+.ochaya-overview__copy ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(47, 47, 61, 0.16);
+}
+
+.ochaya-overview__copy li {
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(47, 47, 61, 0.16);
+}
+
+.ochaya-work {
+  padding-top: 7rem;
+}
+
+.ochaya-work__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 2.5rem;
+}
+
+.ochaya-media {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: end;
+}
+
+.ochaya-media__item--wide {
+  grid-column: span 6;
+}
+
+.ochaya-media__item--portrait {
+  grid-column: span 2;
+}
+
+.ochaya-media__item--lower-right {
+  grid-column: 11 / span 2;
+  grid-row: 2;
+}
+
+.ochaya-media__placeholder {
+  height: 620px;
+  background: #fffcef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.ochaya-media__placeholder img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.ochaya-media__placeholder--video {
+  background: #fffcef;
+}
+
+.ochaya-media__placeholder--video video {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #fffcef;
+}
+
+.ochaya-media__placeholder--waiting {
+  background: #f0eadf;
+  color: #4d4d5a;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 4.5rem);
+  height: 620px;
+  text-align: center;
+  padding: 1rem;
+}
+
+.ochaya-media__placeholder--alt {
+  background: #d8d0bf;
+  height: 430px;
+  color: #2f2f3d;
+}
+
+.ochaya-media__placeholder--cream {
+  background: #fffcef;
+  height: 570px;
+  color: #4d4d5a;
+  border: 1px solid rgba(47, 47, 61, 0.12);
+}
+
+.ochaya-media__placeholder--red {
+  background: #f0eadf;
+  height: 600px;
+  color: #4d4d5a;
+}
+
+.ochaya-media__item p {
+  margin: 0.75rem 0 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ochaya-more {
+  margin: 4rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 0, 0, 0.35);
+  color: #ff0000;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .experience-teaser,
+  .ochaya-main {
+    width: calc(100% - 2rem);
+  }
+
+  .experience-teaser {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .experience-teaser__card {
+    min-height: 360px;
+  }
+
+  .ochaya-hero {
+    min-height: 440px;
+  }
+
+  .ochaya-overview {
+    gap: 2rem;
+  }
+
+  .ochaya-media {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .ochaya-media__item--wide {
+    grid-column: span 6;
+  }
+
+  .ochaya-media__item--portrait {
+    grid-column: span 3;
+  }
+
+  .ochaya-media__item--lower-right {
+    grid-column: span 3;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-teaser {
+    margin: 5rem auto;
+  }
+
+  .experience-teaser__card,
+  .ochaya-hero,
+  .ochaya-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-teaser__card {
+    min-height: 520px;
+  }
+
+  .experience-teaser__brand {
+    min-height: 250px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 252, 239, 0.38);
+  }
+
+  .experience-teaser__brand img {
+    min-height: 250px;
+  }
+
+  .experience-teaser__copy {
+    min-height: 270px;
+  }
+
+  .ochaya-hero {
+    min-height: auto;
+  }
+
+  .ochaya-hero__copy {
+    min-height: 360px;
+  }
+
+  .ochaya-hero__brand {
+    min-height: 280px;
+  }
+
+  .ochaya-hero__brand img {
+    min-height: 280px;
+  }
+
+  .ochaya-overview {
+    padding: 4.5rem 0;
+  }
+
+  .ochaya-work {
+    padding-top: 4.5rem;
+  }
+
+  .ochaya-work__heading {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .ochaya-media {
+    grid-template-columns: 1fr;
+  }
+
+  .ochaya-media__item--wide,
+  .ochaya-media__item--portrait {
+    grid-column: 1;
+  }
+
+  .ochaya-media__placeholder,
+  .ochaya-media__placeholder--waiting {
+    height: 540px;
+  }
+
+  .ochaya-media__placeholder--alt {
+    height: 500px;
+  }
+
+  .ochaya-media__item--portrait:last-child {
+    grid-column: auto;
   }
 }
