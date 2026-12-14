@@ -3386,7 +3386,7 @@ body.home .home-about {
   justify-content: flex-end;
 }
 
-.ochaya-hero h1 {
+.ochaya-hero h2 {
   margin: 0;
   color: #ff0000;
   font-family: 'DM Serif Display', Georgia, serif;
@@ -3700,5 +3700,244 @@ body.home .home-about {
 
   .ochaya-media__item--portrait:last-child {
     grid-column: auto;
+  }
+}
+
+.ochaya-taste-test {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  border-top: 1px solid #ff0000;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.ochaya-taste-test__copy {
+  max-width: 34rem;
+}
+
+.ochaya-taste-test__copy h1 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(3rem, 6.4vw, 6.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.055em;
+  font-weight: 400;
+}
+
+.ochaya-taste-test__copy h1 span {
+  display: block;
+  margin-top: 0.45em;
+  color: #ff0000;
+  font-size: 0.64em;
+  line-height: 1.02;
+}
+
+.ochaya-taste-test__copy > p:last-child {
+  max-width: 33rem;
+  margin: 2rem 0 0;
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 1.65;
+}
+
+.ochaya-taste-test__video {
+  width: min(100%, 460px);
+  max-height: 78svh;
+  margin: 0 auto;
+  justify-self: center;
+  background: #26241f;
+}
+
+.ochaya-taste-test__video video {
+  display: block;
+  width: auto;
+  aspect-ratio: 404 / 720;
+  max-width: 100%;
+  max-height: 78svh;
+  height: auto;
+  object-fit: contain;
+  background: #26241f;
+  margin-inline: auto;
+}
+
+.ochaya-taste-test__video figcaption {
+  padding: 0.8rem 0;
+  color: #fffcef;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ochaya-behind {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.ochaya-behind__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.ochaya-behind__heading h2 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+}
+
+.ochaya-behind__heading h2 em {
+  color: #ff0000;
+  font-weight: 400;
+}
+
+.ochaya-behind__heading > p {
+  max-width: 20rem;
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.ochaya-taste-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+  align-items: start;
+}
+
+.ochaya-taste-gallery__item {
+  grid-column: span 7;
+  min-width: 0;
+  margin: 0;
+}
+
+.ochaya-taste-gallery__item--narrow {
+  grid-column: span 5;
+}
+
+.ochaya-taste-gallery__item:nth-child(3) {
+  grid-column: 2 / span 5;
+}
+
+.ochaya-taste-gallery__item a {
+  display: block;
+  overflow: hidden;
+  background: #f0eadf;
+}
+
+.ochaya-taste-gallery__item a:focus-visible {
+  outline: 2px solid #ff0000;
+  outline-offset: 4px;
+}
+
+.ochaya-taste-gallery__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 220ms ease;
+}
+
+.ochaya-taste-gallery__item a:hover img {
+  transform: scale(1.015);
+}
+
+.ochaya-taste-gallery__item figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  color: #4d4d5a;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 900px) {
+  .ochaya-taste-test {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .ochaya-taste-test {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 3.5rem 0;
+  }
+
+  .ochaya-taste-test__copy h1 {
+    font-size: clamp(2.8rem, 13vw, 4.5rem);
+  }
+
+  .ochaya-taste-test__video {
+    width: min(100%, 360px);
+    max-height: 68svh;
+  }
+
+  .ochaya-taste-test__video video {
+    max-height: 68svh;
+  }
+
+  .ochaya-behind__heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .ochaya-taste-gallery {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.75rem 0.75rem;
+  }
+
+  .ochaya-taste-gallery__item {
+    grid-column: span 4;
+  }
+
+  .ochaya-taste-gallery__item--narrow {
+    grid-column: span 2;
+  }
+
+  .ochaya-taste-gallery__item:nth-child(3) {
+    grid-column: 1 / span 3;
+  }
+
+  .ochaya-taste-gallery__item figcaption {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .ochaya-page .home-header {
+    min-height: 0;
+    align-items: flex-start;
+    gap: 0.65rem;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+  }
+
+  .ochaya-page .home-nav {
+    min-width: 0;
+    flex: 1;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.1rem 0.55rem;
+  }
+
+  .ochaya-page .home-nav a {
+    min-height: 44px;
+    font-size: 0.58rem;
+    letter-spacing: 0.03em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ochaya-taste-gallery__item img {
+    transition: none;
   }
 }
